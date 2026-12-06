@@ -14,7 +14,7 @@ import requests
 from cryptography.hazmat.primitives.asymmetric import ec
 
 # ---------------- CONFIG ----------------
-KEYWORDS = ["ブルーロック ちみけも"]
+KEYWORDS = ["ブルーロック ちみけも", "くたくたたった コリンク"]
 EXCLUDE_KEYWORDS = ""
 PRICE_MIN = None
 PRICE_MAX = None
